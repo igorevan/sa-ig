@@ -2,5 +2,21 @@
   xsi:schemaLocation="http://hl7.org/fhir ../../input-cache/schemas/R5/fhir-single.xsd">
   <a name="lives"> </a>
   <h3>Lives do SA</h3>
+  <p> Seguem as lives sobre os Guias de Implementação realizadas pelo Datasus. Essas transmissões
+    têm teor informativo e abordam tanto o contexto negocial quanto técnico dos guias. </p>
 
+  <a name="live1"> </a>
+  <h4>
+    <a href="https://www.youtube.com/live/w4OzwL7tdss?si=SMLkl9n3E2GmXkWf">Live de lançamento do SA na RNDS
+      (26/06/2026)</a>
+  </h4>
+  <p>Live de lançamento do Modelo do Sumário de Alta (SA) na RNDS.</p>
+
+  <div>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/w4OzwL7tdss?origin=https://fhir.saude.gov.br"
+      title="YouTube video player" frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen">
+    </iframe>
+  </div>
 </div>

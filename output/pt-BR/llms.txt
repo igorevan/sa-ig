@@ -8,6 +8,7 @@
 * [Suporte da RNDS](suporte.md)
 * [Modelo de Informação](miSA.md)
 * [Feedback](forms.md)
+* [Lives](lives.md)
 * [Integração](integracao.md)
 * [Resumo de Artefatos](artifacts.md)
 * [Modelo Computacional](mcSA.md)

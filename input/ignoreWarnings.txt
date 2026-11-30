@@ -32,6 +32,10 @@ Para o tipo complexo CodeableConcept, considere a possibilidade de utilizar um p
 The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
 An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+%Note that in a future version of the IG Publisher, the ci-build will refuse to build an IG that has these, whatever you accept here%
 
 # Erros relacionados a versão do validador da RNDS
 %Constraint failed%
+
+# Erros relacionados ao template
+%path-image-source%

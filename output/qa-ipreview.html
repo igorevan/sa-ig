@@ -182,7 +182,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
           Pacote br.gov.saude.sa.fhir#1.0.0 baseado em FHIR 4.0.1.
           Gerado 
   
-    2026-11-25
+    2026-11-30
   
 
           
@@ -209,6 +209,314 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
              
                 Creative Commons 0
          (        <a href="pt-BR/searchform.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRAlergiaReacaoAdversa-1.0Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRAlergiaReacaoAdversa-1.0-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRConjuntoMinimoDados-1.1Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRConjuntoMinimoDados-1.1-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRContatoAssistencial-1.0Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRContatoAssistencial-1.0-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRLocalAtendimento-1.0Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRLocalAtendimento-1.0-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRMedicamentoMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRMedicamento-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRObservacaoDescritiva-1.0Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRObservacaoDescritiva-1.0-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRPlanoCuidados-1.0Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRPlanoCuidados-1.0-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRPrescricaoMedicamentoMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRPrescricaoMedicamento-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRProblemaDiagnosticoMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRProblemaDiagnostico-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRProcedimentoRealizado-1.0Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRProcedimentoRealizado-1.0-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRRegistroPrescricaoMedicamentoMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRRegistroPrescricaoMedicamento-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRRestricaoFuncionalIncapacidadeSaude-1.0Mo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRRestricaoFuncionalIncapacidadeSaude-1.0-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRResumoEvolucaoClinicaMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRResumoEvolucaoClinica-mappings.html">src</a>
+)
+      </li>
+      <li>
+  // eeaa2d80-4de9-48d2-9a72-1bf02cda6455
+if (typeof htColToggle === 'undefined') {
+  window.htColApply = function(k, show) {
+    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
+    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
+  };
+  window.htColToggle = function(cb) {
+    var k = cb.getAttribute('data-col-toggle');
+    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
+    htColApply(k, cb.checked);
+  };
+}
+document.querySelectorAll('#ctBRSumarioAltaMo input[data-col-toggle]').forEach(function(cb) {
+  var k = cb.getAttribute('data-col-toggle');
+  var s = null;
+  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
+  if (s === 'false') { htColApply(k, false); }
+});
+ (        <a href="pt-BR/StructureDefinition-BRSumarioAlta-mappings.html">src</a>
 )
       </li>
       <li>
@@ -350,8 +658,8 @@ There are examples where a medication request may include the option of an oral 
           Pacote br.gov.saude.sa.fhir#1.0.0 baseado em           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Gerado 
-            <span title="2026-11-25 10:17:00 -0300">
-    2026-11-25
+            <span title="2026-11-30 11:27:00 -0300">
+    2026-11-30
   </span>
 
 
@@ -383,13 +691,38 @@ This is a metadata field from           <a href="http://wiki.ihe.net/index.php?t
       </tr>
       <tr>
         <td>
+          <a href="pt-BR/StructureDefinition-BRMedicamento-definitions.html">web</a>
+        </td>
+        <td>
+          <a href="http://www.ncpdp.org/NCPDP/media/pdf/NCPDPEprescribing101.pdf">www.ncpdp.org</a>
+        </td>
+        <td>
+          <a href="http://www.ncpdp.org/NCPDP/media/pdf/NCPDPEprescribing101.pdf">Mapping to NCPDP SCRIPT 10.6</a>
+ (script10.6)
+        </td>
+      </tr>
+      <tr>
+        <td>
           <a href="pt-BR/StructureDefinition-BRMedicamento-mappings.html">web</a>
         </td>
         <td>
-          <a href="http://ncpdp.org/SCRIPT10_6">ncpdp.org</a>
+          <a href="http://www.ncpdp.org/NCPDP/media/pdf/NCPDPEprescribing101.pdf">www.ncpdp.org</a>
         </td>
         <td>
-          <a href="http://ncpdp.org/SCRIPT10_6" title="http://ncpdp.org/SCRIPT10_6">Mapping to NCPDP SCRIPT 10.6</a>
+          <a href="http://www.ncpdp.org/NCPDP/media/pdf/NCPDPEprescribing101.pdf" title="Mapping to NCPDP SCRIPT 10.6">Mapping to NCPDP SCRIPT 10.6</a>
+          <a name="script10.6"> </a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="pt-BR/StructureDefinition-BRObservacaoDescritiva-1.0-definitions.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/conceptdomain">snomed.info</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/conceptdomain">SNOMED CT Concept Domain Binding</a>
+ (sct-concept)
         </td>
       </tr>
       <tr>
@@ -400,7 +733,8 @@ This is a metadata field from           <a href="http://wiki.ihe.net/index.php?t
           <a href="http://snomed.info/conceptdomain">snomed.info</a>
         </td>
         <td>
-          <a href="http://snomed.info/conceptdomain" title="http://snomed.info/conceptdomain">SNOMED CT Concept Domain Binding</a>
+          <a href="http://snomed.info/conceptdomain" title="SNOMED CT Concept Domain Binding">SNOMED CT Concept Domain Binding</a>
+          <a name="sct-concept"> </a>
         </td>
       </tr>
       <tr>
@@ -697,6 +1031,21 @@ Com essas evidências, o integrador poderá solicitar acesso ao ambiente de prod
         <td>
           <a href="https://mobileapps-prd.saude.gov.br/portal-servicos/files/f3bd659c8c8ae3ee966e575fde27eb58/fb46e2bf9dd140ecfd74424aee49a0a2_jdpiqrqwx.pdf">Link
     para o documento da lista de erros</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="pt-BR/lives.html">web</a>
+        </td>
+        <td>
+          <a href="https://www.youtube.com/live/w4OzwL7tdss?si=SMLkl9n3E2GmXkWf">www.youtube.com</a>
+        </td>
+        <td>
+
+              <a href="https://www.youtube.com/live/w4OzwL7tdss?si=SMLkl9n3E2GmXkWf">Live de lançamento do SA na RNDS
+      (26/06/2026)</a>
+
+  
         </td>
       </tr>
       <tr>
