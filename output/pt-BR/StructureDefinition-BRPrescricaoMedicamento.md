@@ -70,7 +70,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRPrescricaoMedi
   "title" : "Prescrição de Medicamento",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-30T11:27:26-03:00",
+  "date" : "2026-12-03T14:37:36-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",

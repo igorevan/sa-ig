@@ -6,7 +6,7 @@
   "status": "release",
   "sequence": "Releases",
   "desc": "Primeira versão estável (1.0.0) do Guia de Implementação do SA.",
-  "changes": "changes.html",
+  "changes": "history.html",
   "first": true,
   "title": "Guia de Implementação do Sumário de Alta (SA) da RNDS",
   "registry-description": "Primeira versão do Guia de Implementação do Sumário de Alta (SA) da RNDS",
