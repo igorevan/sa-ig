@@ -6,8 +6,8 @@
   "status" : "active",
   "package-id" : "br.gov.saude.sa.fhir",
   "ig-ver" : "1.0.0",
-  "date" : "Thu, 03 Dec, 2026 14:37:36 -0300",
-  "dateISO8601" : "2026-12-03T14:37:36-03:00",
+  "date" : "Mon, 07 Dec, 2026 11:40:50 -0300",
+  "dateISO8601" : "2026-12-07T11:40:50-03:00",
   "errs" : 5,
   "warnings" : 0,
   "hints" : 0,
@@ -16,5 +16,5 @@
   "suppressed-warnings" : 228,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 5725387200
+  "maxMemory" : 4978040608
 }

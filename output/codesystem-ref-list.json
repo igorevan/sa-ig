@@ -152,8 +152,8 @@
     "oids" : ["2.16.840.1.113883.4.642.1.1074"],
     "uses" : {
     },
-    "ValueSet-BREstadoResolucaoDiagnosticoProblema-1.0.html" : "Estado da Resolução de Diagnóstico ou Problema",
-    "ValueSet-BREstadoRestricaoFuncionalIncapacidadeSaude-1.0.html" : "Estado da Restrição Funcional ou Incapacidade de Saúde"
+    "ValueSet-BREstadoRestricaoFuncionalIncapacidadeSaude-1.0.html" : "Estado da Restrição Funcional ou Incapacidade de Saúde",
+    "ValueSet-BREstadoResolucaoDiagnosticoProblema-1.0.html" : "Estado da Resolução de Diagnóstico ou Problema"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/diagnosis-role",

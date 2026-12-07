@@ -64,7 +64,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRIntervaloDoses
   "name" : "BRIntervaloDoses",
   "title" : "Intervalo de Doses",
   "status" : "active",
-  "date" : "2026-12-03T14:37:36-03:00",
+  "date" : "2026-12-07T11:40:50-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
