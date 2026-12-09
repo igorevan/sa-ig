@@ -123,7 +123,7 @@ O Sumário de Alta (SA) consiste no documento que contém o relato clínico obje
  | Uma indicação do potencial de danos nos órgãos críticos do sistema ou consequência de ameaça à vida. | `AllergyIntolerance.criticality` |
 | 3 | [0..1] | Data/hora da instalação da reação adversa | ISO 8601 |  | `AllergyIntolerance.onsetDateTime` |
 | 3 | [0..1] | Evolução da alergia/reação adversa | Texto livre |  | `AllergyIntolerance.note` |
-| 1 | [1..1] | Prescrição da alta |  |  | `Composition [(BRRegistroPrescricaoMedicamento)](StructureDefinition-BRRegistroPrescricaoMedicamento.md)``MedicationRequest [(BRPrescricaoMedicamento)](StructureDefinition-BRPrescricaoMedicamento.md)``Medication [(BRMedicamento)](StructureDefinition-BRMedicamento.md)` |
+| 1 | [0..1] | Prescrição da alta |  |  | `Composition [(BRRegistroPrescricaoMedicamento)](StructureDefinition-BRRegistroPrescricaoMedicamento.md)``MedicationRequest [(BRPrescricaoMedicamento)](StructureDefinition-BRPrescricaoMedicamento.md)``Medication [(BRMedicamento)](StructureDefinition-BRMedicamento.md)` |
 | 2 | [0..1] | Medicamentos prescritos na alta (não estruturado) |  |  | `MedicationRequest` |
 | 3 | [1..1] | Descrição da prescrição | Texto livre | Descrição da prescrição de medicamentos de forma livre, em texto, podendo ter vários medicamentos no mesmo texto. O profissional prescritor deverá descrever todos os campos necessários a uma prescrição, entre outros elementos relevantes. | `MedicationRequest.dosageInstruction.text` |
 | 2 | [0..1] | Medicamentos prescritos na alta (estruturado) |  |  | `MedicationRequest` |

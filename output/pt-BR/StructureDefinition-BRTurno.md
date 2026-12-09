@@ -65,7 +65,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRTurno.csv), [E
   "title" : "Turno",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-09T15:53:45-03:00",
+  "date" : "2026-12-09T16:24:17-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
