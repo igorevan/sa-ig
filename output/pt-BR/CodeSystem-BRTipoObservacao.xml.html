@@ -29,6 +29,7 @@
   	<!-- Placeholder for child template CSS declarations -->
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -44,7 +45,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
@@ -157,6 +158,10 @@
         <a href="suporte.html">Suporte da RNDS</a>
       </li>
     </ul>
+  </li>
+
+  <li>
+    <a href="https://fhir.saude.gov.br/">IG Base da RNDS</a>
   </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
@@ -276,15 +281,15 @@
 
   <pre class="xml" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-xml" style="white-space: pre; text-wrap: nowrap;">
 &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem">CodeSystem</a> xmlns=&quot;http://hl7.org/fhir&quot;&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;BRTipoObservacao&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.meta">meta</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.id">id</a> <a href="http://hl7.org/fhir/R4/datatypes.html#id">value</a>=&quot;BRTipoObservacao&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.lastUpdated">lastUpdated</a> <a href="http://hl7.org/fhir/R4/datatypes.html#instant">value</a>=&quot;2020-03-11T18:25:29.666+00:00&quot;/&gt;
-  &lt;/<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.meta">meta</a>&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/resource.html#CodeSystem.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;pt-BR&quot;/&gt;
-  &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#CodeSystem.text">text</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">meta</a>&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/resource.html#Resource.language">language</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;pt-BR&quot;/&gt;
+  &lt;<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
     &lt;<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a> <a href="http://hl7.org/fhir/R4/datatypes.html#code">value</a>=&quot;generated&quot;/&gt;
     &lt;div xml:lang=&quot;pt-BR&quot; xmlns=&quot;http://www.w3.org/1999/xhtml&quot; lang=&quot;pt-BR&quot;&gt;&lt;p class=&quot;res-header-id&quot;&gt;&lt;b&gt;Narrativa gerada: CodeSystem BRTipoObservacao&lt;/b&gt;&lt;/p&gt;&lt;a name=&quot;BRTipoObservacao&quot;&gt; &lt;/a&gt;&lt;a name=&quot;hcBRTipoObservacao&quot;&gt; &lt;/a&gt;&lt;div style=&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%&quot;&gt;&lt;p style=&quot;margin-bottom: 0px&quot;&gt;Última atualização: 2020-03-11 18:25:29+0000; Língua: pt-BR&lt;/p&gt;&lt;/div&gt;&lt;p&gt;Este case-sensitive sistema de código &lt;code&gt;http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoObservacao&lt;/code&gt; define o seguinte códigos:&lt;/p&gt;&lt;table class=&quot;codes&quot;&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;&lt;b&gt;Código&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Ecrã&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;DSIA&lt;a name=&quot;BRTipoObservacao-DSIA&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Declaração Subjetiva do Indivíudo para o Atendimento&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;RECIDI&lt;a name=&quot;BRTipoObservacao-RECIDI&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Resumo da evolução clínica do indivíduo durante a internação&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;DF&lt;a name=&quot;BRTipoObservacao-DF&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Dados do desfecho&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;IAC&lt;a name=&quot;BRTipoObservacao-IAC&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Informações Adicionais/Complementares&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;P&lt;a name=&quot;BRTipoObservacao-P&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Peso&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;A&lt;a name=&quot;BRTipoObservacao-A&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Altura&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;PC&lt;a name=&quot;BRTipoObservacao-PC&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Perímetro Cefálico&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;CA&lt;a name=&quot;BRTipoObservacao-CA&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Circunferência Abdominal&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;white-space:nowrap&quot;&gt;PA&lt;a name=&quot;BRTipoObservacao-PA&quot;&gt; &lt;/a&gt;&lt;/td&gt;&lt;td&gt;Pressão Arterial&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;<a name="end-xhtml"></a>
-  &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#CodeSystem.text">text</a>&gt;
+  &lt;/<a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">text</a>&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.url">url</a> <a href="http://hl7.org/fhir/R4/datatypes.html#uri">value</a>=&quot;http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoObservacao&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.version">version</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;1.0.0&quot;/&gt;
   &lt;<a href="http://hl7.org/fhir/R4/codesystem.html#CodeSystem.name">name</a> <a href="http://hl7.org/fhir/R4/datatypes.html#string">value</a>=&quot;BRTipoObservacao&quot;/&gt;
@@ -405,8 +410,8 @@
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
           Pacote br.gov.saude.sa.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Gerado 
-  <span title="2026-12-07 11:40:00 -0300">
-    2026-12-07
+  <span title="2026-12-09 15:53:00 -0300">
+    2026-12-09
   </span>
 
           <br/>

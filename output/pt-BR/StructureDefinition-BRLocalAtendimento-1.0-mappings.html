@@ -27,6 +27,7 @@
   	<!-- Placeholder for child template CSS declarations -->
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -42,7 +43,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
@@ -155,6 +156,10 @@
         <a href="suporte.html">Suporte da RNDS</a>
       </li>
     </ul>
+  </li>
+
+  <li>
+    <a href="https://fhir.saude.gov.br/">IG Base da RNDS</a>
   </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
@@ -295,8 +300,8 @@
 <h3>Mappings to other Structures</h3>
 <p>No Mappings Found</p>
 <h3>Other Mappings</h3>
-<div><fieldset style="border: none; padding: 0; margin: 0 0 4px 0; font-size: 11px; font-family: verdana" id="ctBRLocalAtendimento-1.0Mo"><legend style="float: left; padding: 0 6px 0 0; font-weight: bold">Show Mappings:</legend><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-rim"/> RIM Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-w5"/> FiveWs Pattern Mapping</label></fieldset>
-<table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="BRLocalAtendimento-1.0Mo" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="O nome lógico do elemento">Nome</a></th><th scope="col" style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=186" title="RIM Mapping">RIM Mapping</a><a name="rim"> </a></th><th scope="col" style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/fivews.html" title="FiveWs Pattern Mapping">FiveWs Pattern Mapping</a><a name="w5"> </a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a></span></th></tr>
+<div><fieldset data-fhir-ht-col-toggles="true" style="border: none; padding: 0; margin: 0 0 4px 0; font-size: 11px; font-family: verdana" id="ctBRLocalAtendimento-1.0Mo"><legend style="float: left; padding: 0 6px 0 0; font-weight: bold">Show Mappings:</legend><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-rim"/> RIM Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-w5"/> FiveWs Pattern Mapping</label></fieldset>
+<table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="BRLocalAtendimento-1.0Mo" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="O nome lógico do elemento">Nome</a></th><th scope="col" style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=186" title="RIM Mapping">RIM Mapping</a><a name="rim"> </a></th><th scope="col" style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/fivews.html" title="FiveWs Pattern Mapping">FiveWs Pattern Mapping</a><a name="w5"> </a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
 <tr fhir="generated-heirarchy" id="o-a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Recursos" class="hierarchy"/> <a href="StructureDefinition-BRLocalAtendimento-1.0-definitions.html#Location" title="Uma referência genérica aos locais onde um Contato Assistencial pode acontecer.">Location</a><a name="o-Location"> </a></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>.Role[classCode=SDLC]</div></td>
@@ -429,25 +434,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <div>n/a</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="3" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legenda para este formato"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentação para este formato</a></td></tr></table><script type="text/javascript">  // 1d9b1f07-5ec9-49b1-8e3e-aeaf1d002524
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctBRLocalAtendimento-1.0Mo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
-</script></div>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="3" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legenda para este formato"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentação para este formato</a></td></tr></table></div>
 
   <!-- insert notes if present -->
   
@@ -504,8 +491,8 @@ document.querySelectorAll('#ctBRLocalAtendimento-1.0Mo input[data-col-toggle]').
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
           Pacote br.gov.saude.sa.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Gerado 
-  <span title="2026-12-07 11:40:00 -0300">
-    2026-12-07
+  <span title="2026-12-09 15:53:00 -0300">
+    2026-12-09
   </span>
 
           <br/>
