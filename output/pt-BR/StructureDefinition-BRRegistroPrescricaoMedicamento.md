@@ -71,7 +71,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRRegistroPrescr
   "title" : "Registro de Prescrição de Medicamento",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-11T09:47:56-03:00",
+  "date" : "2026-12-11T11:34:22-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",

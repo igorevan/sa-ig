@@ -19,7 +19,7 @@
   fhir:StructureDefinition.title [ fhir:value "Medicamento (StructureDefinition)"] ;
   fhir:StructureDefinition.status [ fhir:value "active"] ;
   fhir:StructureDefinition.experimental [ fhir:value "false"^^xsd:boolean] ;
-  fhir:StructureDefinition.date [ fhir:value "2026-12-11T09:47:56-03:00"^^xsd:dateTime] ;
+  fhir:StructureDefinition.date [ fhir:value "2026-12-11T11:34:22-03:00"^^xsd:dateTime] ;
   fhir:StructureDefinition.publisher [ fhir:value "Ministério da Saúde do Brasil"] ;
   fhir:StructureDefinition.contact [
      fhir:index -1 ;

@@ -15,7 +15,7 @@
   "title" : "Guia de Implementação do Sumário de Alta (SA) da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-11T09:47:56-03:00",
+  "date" : "2026-12-11T11:34:22-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
@@ -1781,6 +1781,11 @@
       "page" : [{
         "nameUrl" : "index.html",
         "title" : "Principal",
+        "generation" : "html"
+      },
+      {
+        "nameUrl" : "abstract.html",
+        "title" : "Abstract",
         "generation" : "html"
       },
       {
