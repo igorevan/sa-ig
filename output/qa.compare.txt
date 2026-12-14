@@ -1,10 +1,10 @@
 SARNDSIG : Validation Results
 =========================================
 
-err = 5, warn = 234, info = 71, broken links = 0
+err = 5, warn = 233, info = 71, broken links = 0
 $--
 Generated $--. FHIR version $-- for br.gov.saude.sa.fhir#$-- (canonical = https://fhir.saude.gov.br/sa)
- Build Errors : 0 / 13 / 0
+ Build Errors : 0 / 12 / 0
  /home/igor/sa-ig/input/examples/example-SA : 0 / 2 / 5
  /home/igor/sa-ig/input/myig : 0 / 0 / 2
  /home/igor/sa-ig/input/resources/CodeSystem-BRAlergenosCBARA : 1 / 4 / 2
@@ -109,7 +109,6 @@ WARNING: /home/igor/sa-ig/output/index.xml#/div: The element 'style' is not allo
 WARNING: /home/igor/sa-ig/output/lives.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
 WARNING: /home/igor/sa-ig/output/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
 WARNING: /home/igor/sa-ig/output/history.html: This IG generates a page named 'history.html'. That file name is reserved by the publication process, which replaces it with the directory of published versions when the IG is published, so the content generated here will be overwritten and lost. Rename the page to something else (e.g. test-history.html).
-WARNING: /home/igor/sa-ig/output/pt-BR/Bundle-example-SA.html: The html source has duplicate anchor Ids: Condition_null
 WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
