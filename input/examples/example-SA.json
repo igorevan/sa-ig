@@ -457,6 +457,22 @@
             "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAlergiaReacaoAdversa-1.0"
           ]
         },
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+              "code": "confirmed"
+            }
+          ]
+        },
         "patient": {
           "identifier": {
             "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
@@ -492,15 +508,7 @@
           {
             "text": "Alergia a dipirona sódica"
           }
-        ],
-        "verificationStatus": {
-          "coding": [
-            {
-              "system": "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
-              "code": "confirmed"
-            }
-          ]
-        }
+        ]
       }
     },
     {
@@ -513,10 +521,18 @@
           ]
         },
         "status": "completed",
+        "intent": "order",
         "subject": {
           "identifier": {
             "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
             "value": "706004324048847"
+          }
+        },
+        "authoredOn": "2022-03-04",
+        "recorder": {
+          "identifier": {
+            "system": "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0",
+            "value": "162338254590005"
           }
         },
         "medicationReference": {

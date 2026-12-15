@@ -457,6 +457,13 @@
        fhir:link <http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAlergiaReacaoAdversa-1.0>
      ]
   ] ;
+  fhir:AllergyIntolerance.clinicalStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical" ] ;
+       fhir:Coding.code [ fhir:value "active" ]
+     ]
+  ] ;
   fhir:AllergyIntolerance.verificationStatus [
      fhir:CodeableConcept.coding [
        fhir:index 0 ;
@@ -508,6 +515,7 @@
      ]
   ] ;
   fhir:MedicationRequest.status [ fhir:value "completed"] ;
+  fhir:MedicationRequest.intent [ fhir:value "order"] ;
   fhir:MedicationRequest.medicationReference [
      fhir:Reference.reference [ fhir:value "urn:uuid:5c1de72d-fdc9-448d-9032-505dc78de8ca" ]
   ] ;
@@ -515,6 +523,13 @@
      fhir:Reference.identifier [
        fhir:Identifier.system [ fhir:value "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0" ] ;
        fhir:Identifier.value [ fhir:value "706004324048847" ]
+     ]
+  ] ;
+  fhir:MedicationRequest.authoredOn [ fhir:value "2022-03-04"^^xsd:date] ;
+  fhir:MedicationRequest.recorder [
+     fhir:Reference.identifier [
+       fhir:Identifier.system [ fhir:value "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0" ] ;
+       fhir:Identifier.value [ fhir:value "162338254590005" ]
      ]
   ] ;
   fhir:MedicationRequest.note [

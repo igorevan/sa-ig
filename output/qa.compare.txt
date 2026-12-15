@@ -1,11 +1,11 @@
 SARNDSIG : Validation Results
 =========================================
 
-err = 5, warn = 233, info = 71, broken links = 0
+err = 5, warn = 233, info = 70, broken links = 0
 $--
 Generated $--. FHIR version $-- for br.gov.saude.sa.fhir#$-- (canonical = https://fhir.saude.gov.br/sa)
  Build Errors : 0 / 12 / 0
- /home/igor/sa-ig/input/examples/example-SA : 0 / 2 / 5
+ /home/igor/sa-ig/input/examples/example-SA : 0 / 2 / 4
  /home/igor/sa-ig/input/myig : 0 / 0 / 2
  /home/igor/sa-ig/input/resources/CodeSystem-BRAlergenosCBARA : 1 / 4 / 2
  /home/igor/sa-ig/input/resources/CodeSystem-BRCBHPMTUSS : 0 / 1 / 1
@@ -116,7 +116,6 @@ WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in 
 
 
 == input/examples/example-SA.json ==
-INFORMATION: Bundle/example-SA: Bundle.entry[0].resource.section[5]: Este elemento não corresponde a nenhuma fatia conhecida defined in the profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRSumarioAlta|1.0.0 (isto pode não ser um problema, mas deve verificar se não se destina a corresponder a uma fatia)
 INFORMATION: Bundle/example-SA: Bundle.entry[0].resource.section[6]: Este elemento não corresponde a nenhuma fatia conhecida defined in the profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRSumarioAlta|1.0.0 (isto pode não ser um problema, mas deve verificar se não se destina a corresponder a uma fatia)
 INFORMATION: Bundle/example-SA: Bundle.entry[0].resource.section[7]: Este elemento não corresponde a nenhuma fatia conhecida defined in the profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRSumarioAlta|1.0.0 (isto pode não ser um problema, mas deve verificar se não se destina a corresponder a uma fatia)
 INFORMATION: Bundle/example-SA: Bundle.entry[0].resource.status: Reference to draft CodeSystem http://hl7.org/fhir/composition-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoDocumento-1.0|1.0.0

@@ -70,7 +70,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-BRMedicamento.cs
   "title" : "Medicamento (StructureDefinition)",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-14T10:25:28-03:00",
+  "date" : "2026-12-15T15:51:37-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",

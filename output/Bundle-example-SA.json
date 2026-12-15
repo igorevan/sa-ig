@@ -354,6 +354,12 @@
       "meta" : {
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRAlergiaReacaoAdversa-1.0"]
       },
+      "clinicalStatus" : {
+        "coding" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+          "code" : "active"
+        }]
+      },
       "verificationStatus" : {
         "coding" : [{
           "system" : "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
@@ -396,6 +402,7 @@
         "profile" : ["http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPrescricaoMedicamento"]
       },
       "status" : "completed",
+      "intent" : "order",
       "medicationReference" : {
         "reference" : "urn:uuid:5c1de72d-fdc9-448d-9032-505dc78de8ca"
       },
@@ -403,6 +410,13 @@
         "identifier" : {
           "system" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0",
           "value" : "706004324048847"
+        }
+      },
+      "authoredOn" : "2022-03-04",
+      "recorder" : {
+        "identifier" : {
+          "system" : "http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProfissional-1.0",
+          "value" : "162338254590005"
         }
       },
       "note" : [{
