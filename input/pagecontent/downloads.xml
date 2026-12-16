@@ -127,12 +127,19 @@
 	</ol>
 
 	<pre
-		style="overflow-x: auto; padding: 12px;"><code>java -jar validator_cli.jar documento.json -version 4.0.1 -ig package.tgz</code></pre>
+		style="overflow-x: auto; padding: 12px;"><code>java -jar validator_cli.jar documento.json -version 4.0.1 -ig package.tgz -level errors</code></pre>
 
 	<p>
 		O parâmetro <code>-ig</code> carrega as definições do pacote. Os perfis declarados
 		em <code>meta.profile</code> dos recursos são utilizados na validação quando suas
 		definições estão disponíveis.
+	</p>
+
+	<p>
+		Considerando as especificações e particularidades da integração com a RNDS, o
+		comando utiliza <code>-level errors</code> para que o resultado da validação
+		local exiba apenas erros. Os avisos (<em>warnings</em>) e as mensagens
+		informativas (<em>information</em>) são suprimidos do resultado.
 	</p>
 
 	<p>
@@ -159,11 +166,6 @@
 			<strong>Preserve as definições oficiais:</strong> não altere perfis, cardinalidades
 			ou terminologias locais apenas para eliminar mensagens do validador. Corrija
 			os dados ou a configuração e investigue eventuais divergências com a especificação.
-		</li>
-		<li>
-			<strong>Analise o resultado completo:</strong> corrija os erros e avalie os avisos.
-			Mensagens de perfil não encontrado, dependência ausente ou falha na consulta de
-			terminologias indicam que parte da verificação pode não ter sido concluída.
 		</li>
 	</ul>
 

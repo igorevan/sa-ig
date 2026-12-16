@@ -33,10 +33,12 @@
 1. No terminal, execute o comando a seguir, ajustando os caminhos dos arquivos. O exemplo considera os três arquivos na mesma pasta e utiliza FHIR R4 (Versão`4.0.1`).
 
 ```
-java -jar validator_cli.jar documento.json -version 4.0.1 -ig package.tgz
+java -jar validator_cli.jar documento.json -version 4.0.1 -ig package.tgz -level errors
 ```
 
  O parâmetro `-ig` carrega as definições do pacote. Os perfis declarados em `meta.profile` dos recursos são utilizados na validação quando suas definições estão disponíveis. 
+
+ Considerando as especificações e particularidades da integração com a RNDS, o comando utiliza `-level errors` para que o resultado da validação local exiba apenas erros. Os avisos (**warnings**) e as mensagens informativas (**information**) são suprimidos do resultado. 
 
  O arquivo local pode ser utilizado mesmo sem que esta package esteja disponível em um registro de pacotes. Contudo, o validador pode precisar de acesso à rede para obter a especificação base, resolver dependências e consultar terminologias. 
 
@@ -45,7 +47,6 @@ java -jar validator_cli.jar documento.json -version 4.0.1 -ig package.tgz
 *  **Controle as versões:** utilize o guia e a package correspondentes à versão adotada na integração. Registre a versão do IG, da package, do validador e das dependências para permitir a reprodução dos testes. 
 *  **Adapte os exemplos ao cenário:** revise identificadores, códigos, datas e referências entre recursos. Os exemplos ilustram situações específicas e não substituem as regras e orientações do guia. 
 *  **Preserve as definições oficiais:** não altere perfis, cardinalidades ou terminologias locais apenas para eliminar mensagens do validador. Corrija os dados ou a configuração e investigue eventuais divergências com a especificação. 
-*  **Analise o resultado completo:** corrija os erros e avalie os avisos. Mensagens de perfil não encontrado, dependência ausente ou falha na consulta de terminologias indicam que parte da verificação pode não ter sido concluída. 
 
  **Atenção:** a validação local verifica as regras computacionais disponíveis e não garante, isoladamente, a aceitação do documento pela RNDS. Também devem ser atendidas as regras negociais, as orientações do modelo e os requisitos de credenciamento, autenticação e integração aplicáveis. A validação complementa os testes no ambiente de homologação e a leitura integral do guia. 
 

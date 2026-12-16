@@ -342,12 +342,19 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 		</li>
 	</ol>
 
-	<pre style="overflow-x: auto; padding: 12px;"><code>java -jar validator_cli.jar documento.json -version 4.0.1 -ig package.tgz</code></pre>
+	<pre style="overflow-x: auto; padding: 12px;"><code>java -jar validator_cli.jar documento.json -version 4.0.1 -ig package.tgz -level errors</code></pre>
 
 	<p>
 		O parâmetro <code>-ig</code> carrega as definições do pacote. Os perfis declarados
 		em <code>meta.profile</code> dos recursos são utilizados na validação quando suas
 		definições estão disponíveis.
+	</p>
+
+	<p>
+		Considerando as especificações e particularidades da integração com a RNDS, o
+		comando utiliza <code>-level errors</code> para que o resultado da validação
+		local exiba apenas erros. Os avisos (<em>warnings</em>) e as mensagens
+		informativas (<em>information</em>) são suprimidos do resultado.
 	</p>
 
 	<p>
@@ -374,11 +381,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 			<strong>Preserve as definições oficiais:</strong> não altere perfis, cardinalidades
 			ou terminologias locais apenas para eliminar mensagens do validador. Corrija
 			os dados ou a configuração e investigue eventuais divergências com a especificação.
-		</li>
-		<li>
-			<strong>Analise o resultado completo:</strong> corrija os erros e avalie os avisos.
-			Mensagens de perfil não encontrado, dependência ausente ou falha na consulta de
-			terminologias indicam que parte da verificação pode não ter sido concluída.
 		</li>
 	</ul>
 
@@ -446,8 +448,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
           Pacote br.gov.saude.sa.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Gerado 
-  <span title="2026-12-15 15:51:00 -0300">
-    2026-12-15
+  <span title="2026-12-16 11:12:00 -0300">
+    2026-12-16
   </span>
 
           <br/>
